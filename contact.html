@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anand Menaria | Web Designer Portfolio</title>
+    <meta name="description" content="I'm Anand Menaria, a fresher web designer skilled in HTML, CSS, and JavaScript. Explore my portfolio projects.">
+    <link rel="icon" href="/images/tittle icon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/media.css">
+</head>
+<body>
+     <div class="header">
+        <div class="name">
+          <span class="box"></span> <h2> Anand Menaria </h2><span class="sp1"> / Web Designer</span>
+        </div>
+        <div class="togglebt"><button class="togglebutton" type=""><i class="fa-solid fa-bars"></i></button></div>
+        <div class="menu nav">
+            <li><a href="/index.html" class="menus">ABOUT ME</a></li>
+            <li><a href="/resume.html" class="menus">RESUME</a></li>
+            <li><a href="/project.html" class="menus">PROJECT</a></li>
+            <li><a href="/contact.html" class="menus">CONTACT</a></li>
+        </div>
+    </div>
+    <div class="contactfrom">
+        <div class="first"><h2><span><i class="fa-solid fa-square" style="color: blue; font-size: 20px;"></i></span>Let's talk</h2></div>
+        <div class="cntform">
+            <form action="https://formspree.io/f/myzdbvvw"  method="post">
+                <div id="firstfm">
+                    <label for="">First Name</label>
+                    <label class="lastnamelbl" for="">Last Name</label>
+                </div>
+                <div>
+                     <input id="nm" required type="text"  name="first-name">
+                     <input id="nm" required type="text"  name="last-name"> 
+                </div>
+                 <div>
+                    <label for="">Email</label>
+                </div>
+                <div>
+                    <input id="em" required type="email" name="email">
+                </div>
+                <div>
+                    <label for="">Message</label>
+                </div>
+                <div>
+                    <textarea  rows="8" cols="70" name="message"></textarea>
+                </div>
+                <input class="formbtn" type="submit" onclick="return validate()" value="Send">
+            </form>
+        </div>
+    </div>
+    <!-- footer start///////// -->
+     <div class="footer">
+        <div class="call">
+            <h4>Call</h4>
+            <a href="tel:+917300046760">+917300046760</a>
+        </div>
+        <div class="write">
+            <h4>Write</h4>
+            <a target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=menariaanand143@gmail.com&su=Portfolio Inquiry&body=Hello Anand, I saw your portfolio.">
+            menariaanand143@gmail.com
+            </a>
+        </div>
+        <div class="follow">
+            <h4>Follow</h4>
+            <li><a href="https://www.facebook.com/anand.menaria.1" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/anand-menaria-8b74ba248/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="https://www.instagram.com/anand_menaria111/?igsh=ZjJ2OXc3aXVtdHRv#" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=menariaanand143@gmail.com&su=Portfolio Inquiry&body=Hello Anand, I saw your portfolio." target="_blank"><i class="fa-solid fa-envelope"></i></a></li>
+        </div>
+    </div>
+    <!-- footer end/////////// -->
+    <script src="/js/js.js"></script> 
+</body>
+</html>

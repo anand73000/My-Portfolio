@@ -1,0 +1,311 @@
+/* Phones (portrait) */
+@media only screen and (max-width: 480px) 
+{ 
+    .header{height: auto;margin-top: 0px;padding-bottom: 10px;padding-top: 10px;position:static;}
+    .name{width: 90%;padding-right: 0px;}
+    .name h2{font-size: 20px;}
+    .name .box{height: 10px;width: 10px;}
+    .name .sp1{font-size: 15px;}
+    .menu{
+        text-align: center;background-color:rgb(245, 236, 230) ;display: block;transform: scaleY(0);
+        transform-origin: top;
+        opacity: 0;
+        transition: transform 0.9s ease, opacity 0.4s ease;
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;}
+    .nav.active{
+        padding-top: 70px;
+        line-height: 80px;
+        display: inline;
+        transform: scaleY(1);
+        opacity: 1;
+        z-index: 1000;
+    }
+    .menu li{display: block;}
+    .menu a{font-weight: bold;}
+    .menus{text-align: center;}
+    .togglebt{width:10%;text-align: center;}
+    .togglebt .togglebutton{display: block;border: none;color: blue;  z-index: 1001;position: relative;cursor: pointer; font-size: 16px;}
+    /* hearder end////////////////////////////////////// */
+    .details{height: auto;}
+    .details .dp{width: 100%;height: 360px;margin-top: 130px;}
+    .dp .anand{height: 400px;width: 300px;top:24%;left: 50%;transform: translate(-50%, -50%);padding-top: 30px;}
+    .dp .anand .profile{height: 150px;width: 150px;}
+    .myinfo{width: 100%;background-color:  rgb(230, 218, 207);padding-top: 0%;padding-left: 15%;}
+    .myinfo .hello{font-size: 50px;}
+    .myinfo .do{font-size: 18px;}
+    .myinfo .textabtme{width: 90%;margin-top: 20px;margin-bottom: 20px;}
+    /* details end//////////////////////////////////// */
+    .footer{padding-top: 30px;padding-bottom: 30px;}
+    .footer .call{width: 40%;}
+    .footer .write{width: 60%;}
+    .footer .follow{padding-top: 20px;}
+    /* ////////////////// index end////////////////////////// */
+    .resume
+    {   
+    width: 100%;
+    height: auto;
+    background-color: rgb(230,218,206);
+    padding: 40px 40px;
+    }
+    .resume .innerrsm{
+    width: 100%;
+    margin: auto;
+    }
+    .resume .first h2{ font-size: 25px;}
+    .resume .experience{margin-top: 25px;align-items: center;justify-content: center;}
+    .resume .experience h2{font-size: 20px;width: 100%;text-align: center;}
+    .resume .experience .downloadvcbtn{margin-top: 10px;}
+     /* ////////////////////////////resume end////////////////////////////// */
+    .project-container .first h2{font-size: 25px;}
+     .project-container .projectimages{width: 90%;}
+    .project-container .projectimages #image{width: 90%;margin: 15px;}
+    .project-container .projectimages #image::after{height: 76%;}
+    /* //////////////////////////// project end////////////////////////////// */
+    .contactfrom{height: auto;padding-top: 70px;padding-bottom: 90px;}
+    .contactfrom .first h2{ font-size: 25px;}
+    .contactfrom .cntform{width: 90%;padding: 20px 10px 30px 20px;}
+    #firstfm label{margin-right: 0px;}
+    #firstfm .lastnamelbl{margin-left: 100px;}
+    .contactfrom .cntform #nm{width: 45%;margin-right: 10px;}
+   .contactfrom .cntform #em{width: 95%;margin-right: 25px;}
+   .contactfrom .cntform textarea{width: 95%;height: 100px;}
+}
+
+/* Phones (landscape) */
+@media (min-width: 481px) and (max-width: 767px) {
+    .header{height: auto;margin-top: 0px;padding-bottom: 10px;padding-top: 10px;position:static;}
+    .name{width: 90%;padding-right: 0px;}
+    .name h2{font-size: 25px;}
+    .name .box{height: 10px;width: 10px;}
+    .name .sp1{font-size: 15px;}
+    .menu{
+        text-align: center;background-color:rgb(245, 236, 230) ;display: block;transform: scaleY(0);
+        transform-origin: top;
+        opacity: 0;
+        transition: transform 0.9s ease, opacity 0.4s ease;
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .nav.active{
+        
+        padding-top: 70px;
+        line-height: 80px;
+        display: inline;
+        transform: scaleY(1);
+        opacity: 1;
+        z-index: 1000;
+    }
+    .menu li{display: block;}
+    .menu a{font-weight: bold;}
+    .menus{text-align: center;}
+    .togglebt{width:10%;text-align: center;}
+    .togglebt .togglebutton{display: block;border: none;color: blue;  z-index: 1001;position: relative;cursor: pointer; font-size: 20px;} 
+    /* hearder end////////////////////////////////////// */
+    .details{height: auto;}
+    .details .dp{width: 100%;height: 360px;margin-top: 130px;}
+    .dp .anand{height: 400px;width: 330px;top:24%;left: 50%;transform: translate(-50%, -50%);}
+    .dp .anand .profile{height: 150px;width: 150px;}
+    .myinfo{width: 100%;background-color:  rgb(230, 218, 207);padding-top: 0%;padding-left: 20%;}
+    .myinfo .hello{font-size: 50px;}
+    .myinfo .do{font-size: 18px;}
+    .myinfo .textabtme{width: 90%;margin-top: 20px;margin-bottom: 20px;}
+    /* details end///////////////////// */
+    .footer{padding-top: 30px;padding-bottom: 30px;}
+    .footer .call{width: 50%;}
+    .footer .write{width: 50%;}
+    .footer .follow{padding-top: 20px;}
+     /* ////////////////// index end////////////////////////// */
+    .resume
+    {   
+    width: 100%;
+    height: auto;
+    background-color: rgb(230,218,206);
+    padding: 50px 50px;
+    }
+     .resume .innerrsm{
+    width: 100%;
+    margin: auto;
+    }
+    .resume .first h2{ font-size: 25px;}
+    .resume .experience{margin-top: 25px;align-items: center;justify-content: center;display: flex;}
+    .resume .experience h2{font-size: 20px;width: 100%;text-align: center;}
+    .resume .experience .downloadvcbtn{margin-top: 10px;}
+      /* ////////////////////////////resume end////////////////////////////// */
+    .project-container .first h2{font-size: 25px;}
+     .project-container .projectimages{width: 90%;}
+    .project-container .projectimages #image{width: 90%;margin: 15px;}
+    .project-container .projectimages #image::after{height: 79%;}
+    /* //////////////////////////// project end////////////////////////////// */
+    .contactfrom{height: auto;padding-top: 70px;padding-bottom: 70px;}
+    .contactfrom .first h2{ font-size: 25px;}
+    .contactfrom .cntform{width: 80%;padding: 20px 10px 30px 20px;}
+    #firstfm label{margin-right: 0px;}
+    .lastnamelbl{margin-left:150px ;}
+    .contactfrom .cntform #nm{width: 45%;margin-right: 10px;}
+   .contactfrom .cntform #em{width: 95%;margin-right: 25px;}
+   .contactfrom .cntform textarea{width: 95%;height: 100px;}
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+  .header{height: auto;margin-top:0px;justify-content: space-evenly;padding-bottom: 20px;padding-top: 20px;}
+    .name{width: 40%;padding-right: 0px;}
+    .name h2{font-size: 20px;}
+    .name .box{height: 10px;width: 10px;}
+    .name .sp1{font-size: 15px;}
+     .menus{text-align: center;width: 60%;}
+    .menu li{display: inline;}
+    .menu a{font-size: 12px;margin-right: 20px;}
+    .togglebt{width:0%;text-align: center;display: none;}
+    /* hearder end////////////////////////////////////// */
+    .details{height: auto;}
+    .details .dp{width: 50%;height: 550px;}
+    .dp .anand{height: 400px;width: 350px;top:10%;left: 22%;}
+    .dp .anand .profile{height: 150px;width: 150px;}
+    .myinfo{width: 50%;padding-top: 12%;padding-left: 10%;}
+    .myinfo .hello{font-size: 50px;}
+    .myinfo .do{font-size: 18px;}
+    .myinfo .textabtme{width: 90%;margin-top: 20px;margin-bottom: 20px;}
+    /* deatils end ////////////////////////////// */
+    .footer{padding-top: 30px;padding-bottom: 30px;}
+     /* ////////////////// index end////////////////////////// */
+    .resume
+    {   
+    width: 100%;
+    height: auto;
+    background-color: rgb(230,218,206);
+    padding: 50px 50px;
+    }
+     .resume .innerrsm{
+    width: 100%;
+    margin: auto;
+    }
+    .resume .first h2{ font-size: 25px;}
+    .resume .experience{margin-top: 25px;align-items: center;justify-content: space-between;}
+   /* ////////////////////////////resume end////////////////////////////// */
+    .project-container .first h2{font-size: 25px;}
+     .project-container .projectimages{width: 90%;}
+    .project-container .projectimages #image{width: 45%;margin: 15px;}
+    .project-container .projectimages #image::after{height: 76%;}
+    /* //////////////////////////// project end////////////////////////////// */
+    .contactfrom{height: auto;padding-top: 70px;padding-bottom: 70px;}
+    .contactfrom .first h2{ font-size: 25px;}
+    .contactfrom .cntform{width: 80%;padding: 20px 10px 30px 20px;}
+    #firstfm label{margin-right: 0px;}
+    .lastnamelbl{margin-left:175px ;}
+    .contactfrom .cntform #nm{width: 46%;margin-right: 10px;}
+   .contactfrom .cntform #em{width: 95%;margin-right: 25px;}
+   .contactfrom .cntform textarea{width: 95%;height: 100px;}
+}
+/* Tablets */
+@media (min-width: 851px) and (max-width: 991px) { 
+     .header{height: auto;margin-top:0px;justify-content: space-evenly;padding-bottom: 20px;padding-top: 20px;}
+    .name{width: 40%;padding-right: 0px;}
+    .name h2{font-size: 20px;}
+    .name .box{height: 10px;width: 10px;}
+    .name .sp1{font-size: 15px;}
+     .menus{text-align: center;width: 60%;}
+    .menu li{display: inline;}
+    .menu a{font-size: 12px;margin-right: 20px;}
+    .togglebt{width:0%;text-align: center;display: none;}
+    /* hearder end////////////////////////////////////// */
+    .details{height: auto;}
+    .details .dp{width: 45%;height: 550px;}
+    .dp .anand{height: 400px;width: 350px;top:10%;left: 25%;}
+    .dp .anand .profile{height: 150px;width: 150px;}
+    .myinfo{width: 55%;padding-top: 12%;padding-left: 10%;}
+    .myinfo .hello{font-size: 60px;}
+    .myinfo .do{font-size: 18px;}
+    .myinfo .textabtme{width: 90%;margin-top: 20px;margin-bottom: 20px;}
+    /* details end////////////////////////////////////// */
+    .footer{padding-top: 30px;padding-bottom: 30px;}
+     /* ////////////////// index end////////////////////////// */
+    .resume
+    {   
+    width: 100%;
+    height: auto;
+    background-color: rgb(230,218,206);
+    padding: 50px 50px;
+    }
+       .resume .innerrsm{
+    width: 80%;
+    margin: auto;
+    }
+    .resume .first h2{ font-size: 35px;}
+    .resume .experience{margin-top: 25px;align-items: center;justify-content: space-between;}
+      /* ////////////////////////////resume end////////////////////////////// */
+    .project-container .first h2{font-size: 25px;}
+     .project-container .projectimages{width: 90%;}
+    .project-container .projectimages #image{width: 45%;margin: 15px;}
+    .project-container .projectimages #image::after{height: 79%;}
+    /* //////////////////////////// project end////////////////////////////// */
+    .contactfrom{height: auto;padding-top: 70px;padding-bottom: 70px;}
+    .contactfrom .first h2{ font-size: 35px;}
+    .contactfrom .cntform{width: 60%;padding: 20px 10px 30px 20px;}
+    #firstfm label{margin-right: 0px;}
+    .lastnamelbl{margin-left:175px ;}
+    .contactfrom .cntform #nm{width: 46%;margin-right: 10px;}
+   .contactfrom .cntform #em{width: 95%;margin-right: 25px;}
+   .contactfrom .cntform textarea{width: 95%;height: 100px;}
+
+}
+
+/* Laptops */
+@media (min-width: 992px) and (max-width: 1199px) {
+     .details{height: auto;}
+    .details .dp{width: 40%;height: 550px;}
+    .dp .anand{height: 450px;width: 370px;top:10%;left: 29%;}
+    .dp .anand .profile{height: 150px;width: 150px;}
+    .myinfo{width: 60%;padding-top: 11%;padding-left: 10%;}
+    .myinfo .hello{font-size: 80px;}
+    .myinfo .do{font-size: 18px;}
+    .myinfo .textabtme{width: 90%;margin-top: 20px;margin-bottom: 20px;}
+     /* details end//////////////////////////// */
+     .footer{padding-top: 30px;padding-bottom: 30px;}
+     .resume
+    {   
+    width: 100%;
+    height: auto;
+    background-color: rgb(230,218,206);
+    padding: 50px 230px;
+    }
+       .resume .innerrsm{
+    width:100%;
+    margin: auto;
+    }
+    .resume .first h2{ font-size: 35px;}
+    .resume .experience{margin-top: 25px;align-items: center;justify-content: space-between;}
+  /* //////////////////////////////// resume end///////////////////////////////// */
+    .project-container .first h2{font-size: 25px;}
+     .project-container .projectimages{width: 90%;}
+    .project-container .projectimages #image{width: 45%;margin: 15px;}
+    .project-container .projectimages #image::after{height: 80%;}
+     /* //////////////////////////// project end////////////////////////////// */
+    .contactfrom{height: auto;padding-top: 70px;padding-bottom: 70px;}
+    .contactfrom .first h2{ font-size: 35px;}
+    .contactfrom .cntform{width: 50%;padding: 20px 10px 30px 20px;}
+    #firstfm label{margin-right: 0px;}
+    .lastnamelbl{margin-left:175px ;}
+    .contactfrom .cntform #nm{width: 46%;margin-right: 10px;}
+   .contactfrom .cntform #em{width: 95%;margin-right: 25px;}
+   .contactfrom .cntform textarea{width: 95%;height: 100px;}
+} 
+
+/* Desktops */
+@media (min-width: 1284px) {
+   .details{height: auto;}
+    .details .dp{width: 40%;height: 650px;}
+    .dp .anand{height: 450px;width: 370px;top:14%;left: 45%;}
+    .dp .anand .profile{height: 150px;width: 150px;}
+    .myinfo{width: 60%;padding-top: 11%;padding-left: 7%;}
+    .myinfo .hello{font-size: 80px;}
+    .myinfo .do{font-size: 18px;}
+    .myinfo .textabtme{width: 90%;margin-top: 20px;margin-bottom: 20px;}
+     /* details end//////////////////////////// */
+     .footer{padding-top: 50px;padding-bottom: 50px;}
+ }
+    
